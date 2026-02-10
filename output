@@ -1,0 +1,17 @@
+0   68  White        Married  ...                     1              60  Alive
+1   50  White        Married  ...                     5              62  Alive
+2   58  White       Divorced  ...                     7              75  Alive
+3   58  White        Married  ...                     1              84  Alive
+4   47  White        Married  ...                     1              50  Alive
+
+[5 rows x 16 columns]
+
+Model Comparison Table:
+                 Model  Accuracy  Precision    Recall  F1 Score
+0  Logistic Regression  0.889441   0.901218  0.976540  0.937368
+1        Decision Tree  0.816149   0.904545  0.875367  0.889717
+2        Random Forest  0.903106   0.913699  0.978006  0.944759
+3                  SVM  0.883230   0.886842  0.988270  0.934813
+
+Best Model Selected: Random Forest
+Best model saved as best_model_task14.pkl
